@@ -1,12 +1,12 @@
 #include<iostream>
 #include<vector>
 
-int findMax(const std::vector<int>& list){
-	int max = list[0];
+int findMin(const std::vector<int>& list){
+	int min = list[0];
 	for (int i = 0; i< list.size(); i++){
-		if (max < list[i]){max = list[i];}
+		if (min > list[i]){min = list[i];}
 	}
-	return max;
+	return min;
 }
 
 int main(){
@@ -22,7 +22,7 @@ int main(){
 		list.push_back(number);
 	}
 
-	std::cout<<"Максимальное число: " << findMax(list)<<std::endl;
+	std::cout<<"Минимальное число: " << findMin(list)<<std::endl;
 	
 	return 0;
 
