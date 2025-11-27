@@ -23,6 +23,8 @@ int main(){
 	}
 
 	std::cout<<"Максимальное число: " << findMax(list)<<std::endl;
+	
+	return 0;
 
 	
 
